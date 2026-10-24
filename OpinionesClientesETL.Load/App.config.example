@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<configuration>
+  <appSettings>
+    <add key="CsvFolder" value="RUTA_COMPLETA_A_TU_CARPETA_DatosCSV" />
+  </appSettings>
+  <connectionStrings>
+    <add name="OpinionesClientesDB" connectionString="Server=SERVIDOR\SQLEXPRESS;Database=OpinionesClientesDB;Trusted_Connection=True;TrustServerCertificate=True;"/>
+  </connectionStrings>
+</configuration>

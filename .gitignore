@@ -1,0 +1,27 @@
+﻿.vs/
+**/bin/
+**/obj/
+*.user
+*.suo
+CONTEXTO_PROYECTO.md
+OpinionesClientesETL.Load/App.config
+
+# Archivos auxiliares de Windows
+desktop.ini
+Thumbs.db
+
+# Configuracion local y copias de respaldo
+**/App.config
+**/App.config.respaldo
+
+# Archivos auxiliares de Windows
+desktop.ini
+Thumbs.db
+
+# Configuracion local y copias de respaldo
+**/App.config
+**/App.config.respaldo
+
+# Datos y evidencias del ejercicio: mantener fuera de GitHub
+DatosCSV/
+evidencias/
